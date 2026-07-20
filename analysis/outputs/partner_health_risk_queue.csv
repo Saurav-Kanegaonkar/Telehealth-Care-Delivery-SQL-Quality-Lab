@@ -1,0 +1,19 @@
+partner_id,partner_name,segment,csm_owner,booked_visits,completed_visits,completion_rate,no_show_drop_rate,visit_quality_rate,sla_breach_rate,payer_capture_rate,estimated_leakage_amount,open_dq_issues,support_cases,risk_score
+PTR-004,Evergreen Behavioral Care,Employer,Emery,181,126,0.6961,0.2155,0.7519,0.6409,0.8019,3113.26,30,2,48.43
+PTR-010,Harbor Urgent Telemed,Consumer Brand,Emery,161,122,0.7578,0.1615,0.7698,0.6025,0.7802,3316.25,23,2,44.8
+PTR-017,Nova Specialty Partners,Specialty Group,Finley,165,124,0.7515,0.1758,0.8,0.6667,0.8024,3054.3,27,0,44.49
+PTR-012,Atlas Pharmacy Care,Specialty Group,Avery,232,159,0.6853,0.2241,0.7679,0.2328,0.8172,3416.47,30,2,41.07
+PTR-013,Aster Dermatology Online,Retail Clinic,Blair,272,232,0.8529,0.0809,0.8205,0.5809,0.7982,5683.49,31,5,40.46
+PTR-003,Mosaic Women's Health,Retail Clinic,Devon,228,187,0.8202,0.1316,0.8263,0.5307,0.8431,3449.83,38,2,39.21
+PTR-005,Summit Weight Wellness,Specialty Group,Finley,348,298,0.8563,0.0948,0.8179,0.6034,0.8209,6364.4,49,2,39.16
+PTR-016,Oakline Behavioral Health,Employer,Emery,388,327,0.8428,0.1031,0.8418,0.482,0.8547,5727.95,46,5,38.28
+PTR-018,Luma Consumer Health,Specialty Group,Avery,261,218,0.8352,0.1034,0.8311,0.4751,0.8659,3425.11,35,2,36.76
+PTR-011,Meridian Chronic Care,Employer,Finley,159,136,0.8553,0.0755,0.7721,0.4843,0.8475,2366.96,20,1,36.52
+PTR-008,Cedar Specialty Network,Specialty Group,Casey,387,291,0.7519,0.1783,0.8081,0.155,0.7986,7131.67,46,2,36.33
+PTR-009,Prairie Direct Care,Specialty Group,Devon,398,305,0.7663,0.1558,0.8239,0.1683,0.8241,6293.67,44,4,36.13
+PTR-001,BrightPath Virtual Primary Care,Specialty Group,Blair,171,147,0.8596,0.076,0.7667,0.3509,0.7797,3958.08,24,0,34.5
+PTR-015,Copperfield Employer Clinic,Retail Clinic,Devon,359,279,0.7772,0.1309,0.8586,0.2563,0.8449,5337.22,44,1,34.3
+PTR-007,Kindred Pediatrics Online,Employer,Blair,267,210,0.7865,0.1161,0.8009,0.1873,0.8219,4516.53,30,0,33.28
+PTR-002,Northstar Employer Health,Specialty Group,Casey,320,274,0.8562,0.0719,0.8188,0.2656,0.8155,5935.93,39,3,33.18
+PTR-006,Blue Ridge Retail Clinic,Employer,Avery,232,202,0.8707,0.0862,0.7745,0.0991,0.8273,4070.66,42,1,29.63
+PTR-014,Verity Women's Wellness,Specialty Group,Casey,336,296,0.881,0.0744,0.8158,0.0446,0.8459,5340.21,45,2,27.64

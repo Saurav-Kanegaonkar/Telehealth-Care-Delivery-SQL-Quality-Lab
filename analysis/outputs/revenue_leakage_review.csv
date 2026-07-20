@@ -1,0 +1,91 @@
+partner_id,partner_name,payer_type,claims,paid_claims,denied_claims,pending_claims,underpaid_claims,allowed_amount,payment_amount,payer_capture_rate,estimated_leakage_amount
+PTR-014,Verity Women's Wellness,Commercial,513,405,34,42,32,68252.83,55005.15,0.8059,12104.39
+PTR-008,Cedar Specialty Network,Commercial,513,397,34,40,42,67669.45,54947.65,0.812,11658.37
+PTR-009,Prairie Direct Care,Commercial,548,434,37,33,44,71140.07,58765.01,0.826,11206.36
+PTR-016,Oakline Behavioral Health,Commercial,577,468,31,41,37,75128.83,62793.35,0.8358,11193.95
+PTR-015,Copperfield Employer Clinic,Commercial,522,416,24,48,34,68853.77,56744.4,0.8241,11037.84
+PTR-002,Northstar Employer Health,Commercial,501,404,34,27,36,65770.96,54173.06,0.8237,10477.26
+PTR-005,Summit Weight Wellness,Commercial,485,383,24,42,36,63298.75,52242.16,0.8253,10001.95
+PTR-013,Aster Dermatology Online,Commercial,385,308,21,29,27,52353.7,42892.07,0.8193,8595.78
+PTR-007,Kindred Pediatrics Online,Commercial,341,271,22,23,25,44326.93,36518.2,0.8238,7077.68
+PTR-018,Luma Consumer Health,Commercial,379,307,17,24,31,49015.36,41616.96,0.8491,6633.37
+PTR-001,BrightPath Virtual Primary Care,Commercial,276,219,18,19,20,37477.05,30685.87,0.8188,6183.02
+PTR-006,Blue Ridge Retail Clinic,Commercial,333,271,17,23,22,44204.38,37715.46,0.8532,5666.69
+PTR-003,Mosaic Women's Health,Commercial,340,278,15,19,28,44208.49,37777.97,0.8545,5657.4
+PTR-012,Atlas Pharmacy Care,Commercial,269,223,18,15,13,33811.52,28298.67,0.837,4947.28
+PTR-009,Prairie Direct Care,Partner Contract,159,120,7,20,12,24219.11,19003.76,0.7847,4857.02
+PTR-010,Harbor Urgent Telemed,Commercial,213,166,21,9,17,28527.66,23358.26,0.8188,4750.58
+PTR-013,Aster Dermatology Online,Partner Contract,138,104,13,13,8,21209.22,16354.61,0.7711,4504.89
+PTR-011,Meridian Chronic Care,Commercial,243,197,16,10,20,30725.93,25769.38,0.8387,4493.05
+PTR-017,Nova Specialty Partners,Commercial,217,173,14,14,16,28744.15,24004.15,0.8351,4236.25
+PTR-004,Evergreen Behavioral Care,Commercial,228,186,13,16,13,30366.68,25770.65,0.8486,4144.54
+PTR-015,Copperfield Employer Clinic,Medicare,135,98,12,15,10,17145.71,12741.68,0.7431,4129.5
+PTR-016,Oakline Behavioral Health,Medicare,163,127,8,14,14,21881.54,17651.65,0.8067,3893.47
+PTR-016,Oakline Behavioral Health,Partner Contract,176,144,11,6,15,26722.49,22687.65,0.849,3613.21
+PTR-018,Luma Consumer Health,Partner Contract,123,96,7,11,9,19420.95,15683.42,0.8076,3434.28
+PTR-013,Aster Dermatology Online,Medicare,133,100,11,11,11,17311.93,13702.62,0.7915,3366.05
+PTR-008,Cedar Specialty Network,Partner Contract,143,113,10,7,13,22613.05,18916.88,0.8365,3296.99
+PTR-005,Summit Weight Wellness,Partner Contract,143,114,6,13,10,21978.82,18375.46,0.8361,3255.34
+PTR-014,Verity Women's Wellness,Medicare,134,102,10,15,7,17049.52,13544.9,0.7944,3250.94
+PTR-002,Northstar Employer Health,Partner Contract,150,122,9,11,8,24081.29,20430.78,0.8484,3201.94
+PTR-005,Summit Weight Wellness,Medicare,164,136,8,11,9,22134.15,18655.66,0.8428,3156.57
+PTR-008,Cedar Specialty Network,Medicare,138,110,8,8,12,18280.63,14872.81,0.8136,3151.81
+PTR-003,Mosaic Women's Health,Partner Contract,131,107,9,5,10,20787.87,17300.09,0.8322,3080.55
+PTR-007,Kindred Pediatrics Online,Partner Contract,101,77,6,7,11,15847.68,12504.93,0.7891,3076.58
+PTR-018,Luma Consumer Health,Medicare,107,76,4,11,16,14700.75,11447.04,0.7787,3068.37
+PTR-003,Mosaic Women's Health,Medicare,94,63,6,11,14,13148.22,10012.03,0.7615,2978.09
+PTR-015,Copperfield Employer Clinic,Partner Contract,144,118,9,8,9,21463.73,18582.42,0.8658,2563.23
+PTR-008,Cedar Specialty Network,Medicaid,109,85,9,6,9,14180.1,11386.52,0.803,2546.16
+PTR-014,Verity Women's Wellness,Partner Contract,146,123,9,6,8,23723.26,20719.09,0.8734,2521.2
+PTR-017,Nova Specialty Partners,Partner Contract,73,53,9,6,5,12098.92,9404.36,0.7773,2519.87
+PTR-008,Cedar Specialty Network,Self Pay,108,81,9,8,10,12196.45,9523.09,0.7808,2498.24
+PTR-006,Blue Ridge Retail Clinic,Medicaid,72,51,6,6,9,9593.96,7114.86,0.7416,2342.07
+PTR-004,Evergreen Behavioral Care,Partner Contract,72,53,5,7,7,10563.63,8161.28,0.7726,2264.73
+PTR-011,Meridian Chronic Care,Partner Contract,81,65,4,5,7,13343.17,10876.46,0.8151,2254.5
+PTR-004,Evergreen Behavioral Care,Medicare,65,48,6,7,4,9389.11,7166.47,0.7633,2104.46
+PTR-002,Northstar Employer Health,Medicare,129,105,5,7,12,16472.52,14142.93,0.8586,2100.72
+PTR-009,Prairie Direct Care,Medicare,136,116,4,8,8,17475.85,15221.43,0.871,1991.99
+PTR-012,Atlas Pharmacy Care,Medicare,98,80,9,5,4,12838.68,10649.33,0.8295,1956.29
+PTR-001,BrightPath Virtual Primary Care,Partner Contract,89,72,8,4,5,13139.66,10998.55,0.837,1935.82
+PTR-003,Mosaic Women's Health,Medicaid,72,55,4,7,6,9361.88,7311.84,0.781,1928.46
+PTR-015,Copperfield Employer Clinic,Self Pay,92,71,6,7,8,10388.38,8275.17,0.7966,1925.23
+PTR-016,Oakline Behavioral Health,Medicaid,101,85,3,7,6,13278.93,11203.55,0.8437,1902.69
+PTR-002,Northstar Employer Health,Medicaid,103,86,6,5,6,14251.77,12137.0,0.8516,1899.47
+PTR-013,Aster Dermatology Online,Medicaid,88,69,3,8,8,11899.83,9921.45,0.8337,1794.93
+PTR-006,Blue Ridge Retail Clinic,Medicare,108,88,7,4,9,13995.08,12026.46,0.8593,1766.3
+PTR-002,Northstar Employer Health,Self Pay,77,58,7,6,6,8943.24,7085.08,0.7922,1747.77
+PTR-001,BrightPath Virtual Primary Care,Medicare,70,55,4,7,4,9045.21,7164.2,0.792,1739.7
+PTR-015,Copperfield Employer Clinic,Medicaid,99,83,5,7,4,13452.66,11475.48,0.853,1732.82
+PTR-014,Verity Women's Wellness,Medicaid,98,83,3,7,5,13443.52,11508.39,0.8561,1715.58
+PTR-013,Aster Dermatology Online,Self Pay,69,53,2,10,4,7929.36,6128.13,0.7728,1672.51
+PTR-005,Summit Weight Wellness,Self Pay,77,62,6,6,3,8688.69,6907.44,0.795,1646.83
+PTR-005,Summit Weight Wellness,Medicaid,92,71,4,5,12,12144.3,10296.11,0.8478,1638.99
+PTR-011,Meridian Chronic Care,Medicaid,58,42,3,9,4,7737.62,6024.37,0.7786,1616.95
+PTR-018,Luma Consumer Health,Medicaid,90,74,4,3,9,11973.81,10139.79,0.8468,1598.54
+PTR-012,Atlas Pharmacy Care,Partner Contract,85,70,2,6,7,12917.98,11161.52,0.864,1585.0
+PTR-007,Kindred Pediatrics Online,Medicare,87,70,4,6,7,11216.59,9470.37,0.8443,1577.76
+PTR-012,Atlas Pharmacy Care,Self Pay,55,40,4,8,3,6720.73,5038.86,0.7497,1571.55
+PTR-016,Oakline Behavioral Health,Self Pay,112,97,3,8,4,13564.28,11812.82,0.8709,1529.5
+PTR-010,Harbor Urgent Telemed,Partner Contract,58,47,3,4,4,9175.87,7507.71,0.8182,1512.34
+PTR-009,Prairie Direct Care,Self Pay,82,66,3,8,5,9508.96,7870.3,0.8277,1510.34
+PTR-009,Prairie Direct Care,Medicaid,98,85,5,4,4,13208.69,11474.02,0.8687,1477.16
+PTR-006,Blue Ridge Retail Clinic,Partner Contract,90,78,1,6,5,14116.91,12473.6,0.8836,1398.26
+PTR-012,Atlas Pharmacy Care,Medicaid,37,26,2,7,2,4755.63,3289.52,0.6917,1394.9
+PTR-014,Verity Women's Wellness,Self Pay,93,78,8,3,4,10208.07,8676.87,0.85,1372.98
+PTR-010,Harbor Urgent Telemed,Medicare,49,35,3,5,6,6347.32,4914.32,0.7742,1351.35
+PTR-006,Blue Ridge Retail Clinic,Self Pay,65,52,4,6,3,7279.23,5834.55,0.8015,1335.2
+PTR-001,BrightPath Virtual Primary Care,Medicaid,56,41,5,4,6,6468.05,5070.87,0.784,1315.78
+PTR-007,Kindred Pediatrics Online,Medicaid,70,55,3,6,6,8436.94,6969.47,0.8261,1312.48
+PTR-004,Evergreen Behavioral Care,Self Pay,46,31,4,7,4,5154.76,3799.89,0.7372,1240.74
+PTR-001,BrightPath Virtual Primary Care,Self Pay,44,34,4,5,1,5095.65,3914.28,0.7682,1096.31
+PTR-011,Meridian Chronic Care,Medicare,58,46,3,5,4,7120.5,5912.35,0.8303,1073.83
+PTR-017,Nova Specialty Partners,Medicare,49,39,4,3,3,6355.68,5224.78,0.8221,1033.33
+PTR-018,Luma Consumer Health,Self Pay,84,75,5,1,3,9899.25,8703.45,0.8792,1016.59
+PTR-011,Meridian Chronic Care,Self Pay,34,24,3,4,3,3690.68,2824.78,0.7654,803.31
+PTR-003,Mosaic Women's Health,Self Pay,50,41,4,2,3,5505.86,4621.11,0.8393,775.52
+PTR-004,Evergreen Behavioral Care,Medicaid,51,41,1,2,7,6704.24,5841.27,0.8713,760.74
+PTR-017,Nova Specialty Partners,Self Pay,39,30,2,3,4,4818.72,4049.1,0.8403,720.22
+PTR-010,Harbor Urgent Telemed,Self Pay,35,27,0,5,3,3826.28,3070.97,0.8026,713.53
+PTR-017,Nova Specialty Partners,Medicaid,49,42,2,2,3,5976.4,5279.05,0.8833,606.1
+PTR-010,Harbor Urgent Telemed,Medicaid,32,26,0,3,3,4111.84,3492.77,0.8494,564.74
+PTR-007,Kindred Pediatrics Online,Self Pay,52,46,1,3,2,6433.09,5753.1,0.8943,549.65

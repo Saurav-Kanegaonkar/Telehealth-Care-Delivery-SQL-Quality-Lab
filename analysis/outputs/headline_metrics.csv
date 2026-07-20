@@ -1,0 +1,2 @@
+scheduled_week,booked_visits,completed_visits,completion_rate,no_show_drop_rate,avg_wait_hours,median_wait_hours,sla_breach_rate,visit_quality_rate,documentation_clean_rate,payer_capture_rate
+2026-07-13,608,494,0.8125,0.1316,30.79,30.79,0.3454,0.8056,0.8477,0.8132

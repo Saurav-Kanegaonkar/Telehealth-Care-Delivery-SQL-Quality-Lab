@@ -1,0 +1,85 @@
+provider_id,specialty,region,credential_status,scheduled_hours_weekly,active_flag,capacity_segment
+PRV-0001,Pediatrics,West,active,40,True,core
+PRV-0002,Weight Management,Northeast,active,36,True,core
+PRV-0003,Urgent Care,Midwest,active,24,True,core
+PRV-0004,Urgent Care,West,active,28,True,core
+PRV-0005,Pediatrics,West,restricted,24,False,surge
+PRV-0006,Weight Management,West,active,40,True,surge
+PRV-0007,Primary Care,West,active,36,True,limited
+PRV-0008,Pediatrics,Southeast,active,24,True,core
+PRV-0009,Behavioral Health,Southeast,active,28,True,core
+PRV-0010,Weight Management,Southeast,active,28,True,limited
+PRV-0011,Dermatology,West,active,28,True,surge
+PRV-0012,Women's Health,Midwest,active,32,True,limited
+PRV-0013,Urgent Care,Mountain,active,24,True,core
+PRV-0014,Behavioral Health,Mountain,active,24,True,core
+PRV-0015,Women's Health,West,pending_recredential,32,True,surge
+PRV-0016,Weight Management,Northeast,active,32,True,surge
+PRV-0017,Pediatrics,Midwest,restricted,28,False,core
+PRV-0018,Primary Care,Mountain,active,24,True,core
+PRV-0019,Primary Care,Southeast,active,32,True,core
+PRV-0020,Primary Care,Northeast,pending_recredential,40,True,core
+PRV-0021,Urgent Care,Southeast,restricted,32,False,core
+PRV-0022,Dermatology,Northeast,restricted,40,False,surge
+PRV-0023,Primary Care,Southeast,active,40,True,core
+PRV-0024,Dermatology,West,active,28,True,surge
+PRV-0025,Women's Health,Mountain,pending_recredential,40,True,surge
+PRV-0026,Women's Health,West,active,40,True,core
+PRV-0027,Pediatrics,Northeast,active,36,True,core
+PRV-0028,Urgent Care,Midwest,active,40,True,surge
+PRV-0029,Women's Health,Southeast,pending_recredential,24,True,core
+PRV-0030,Women's Health,Mountain,active,32,True,core
+PRV-0031,Weight Management,Mountain,active,32,True,core
+PRV-0032,Behavioral Health,Southeast,active,36,True,core
+PRV-0033,Urgent Care,Mountain,active,36,True,core
+PRV-0034,Primary Care,Northeast,active,36,True,surge
+PRV-0035,Behavioral Health,Midwest,active,40,True,core
+PRV-0036,Urgent Care,Mountain,active,24,True,core
+PRV-0037,Urgent Care,West,pending_recredential,28,True,core
+PRV-0038,Weight Management,Northeast,active,28,True,core
+PRV-0039,Weight Management,West,active,28,True,core
+PRV-0040,Primary Care,Midwest,active,36,True,core
+PRV-0041,Behavioral Health,Northeast,active,36,True,surge
+PRV-0042,Weight Management,Northeast,restricted,24,False,limited
+PRV-0043,Primary Care,Southeast,pending_recredential,36,True,surge
+PRV-0044,Weight Management,Mountain,active,36,True,core
+PRV-0045,Behavioral Health,Midwest,active,28,True,core
+PRV-0046,Urgent Care,Northeast,active,24,True,surge
+PRV-0047,Behavioral Health,Midwest,active,32,True,core
+PRV-0048,Pediatrics,Midwest,active,40,True,core
+PRV-0049,Behavioral Health,Midwest,active,40,True,surge
+PRV-0050,Primary Care,Mountain,active,24,True,core
+PRV-0051,Primary Care,Mountain,active,24,True,surge
+PRV-0052,Behavioral Health,Mountain,active,32,True,core
+PRV-0053,Urgent Care,Mountain,active,28,True,core
+PRV-0054,Primary Care,Northeast,pending_recredential,32,True,core
+PRV-0055,Weight Management,Midwest,pending_recredential,32,True,surge
+PRV-0056,Women's Health,Southeast,active,24,True,surge
+PRV-0057,Primary Care,West,active,40,True,core
+PRV-0058,Primary Care,Mountain,active,36,True,core
+PRV-0059,Weight Management,Midwest,active,36,True,core
+PRV-0060,Dermatology,Midwest,active,40,True,core
+PRV-0061,Weight Management,Northeast,pending_recredential,32,True,core
+PRV-0062,Weight Management,Midwest,active,36,True,limited
+PRV-0063,Women's Health,Midwest,active,40,True,core
+PRV-0064,Pediatrics,Mountain,active,24,True,core
+PRV-0065,Urgent Care,Mountain,active,24,True,core
+PRV-0066,Dermatology,West,active,28,True,surge
+PRV-0067,Behavioral Health,West,active,28,True,limited
+PRV-0068,Urgent Care,Northeast,active,28,True,surge
+PRV-0069,Primary Care,Northeast,active,24,True,core
+PRV-0070,Women's Health,Midwest,active,24,True,core
+PRV-0071,Women's Health,Mountain,active,32,True,surge
+PRV-0072,Weight Management,Midwest,active,40,True,surge
+PRV-0073,Primary Care,West,active,24,True,core
+PRV-0074,Behavioral Health,Southeast,active,24,True,limited
+PRV-0075,Primary Care,West,active,24,True,core
+PRV-0076,Behavioral Health,West,active,24,True,limited
+PRV-0077,Dermatology,Midwest,active,36,True,core
+PRV-0078,Urgent Care,Midwest,active,32,True,core
+PRV-0079,Women's Health,Mountain,active,40,True,core
+PRV-0080,Weight Management,Northeast,active,32,True,core
+PRV-0081,Pediatrics,Midwest,active,36,True,core
+PRV-0082,Urgent Care,Southeast,active,28,True,core
+PRV-0083,Pediatrics,Northeast,pending_recredential,28,True,core
+PRV-0084,Primary Care,Southeast,active,40,True,surge

@@ -1,0 +1,19 @@
+partner_id,partner_name,segment,csm_owner,launch_date,contracted_sla_hours,expected_payer_capture_rate,monthly_target_visits,primary_specialty,region
+PTR-001,BrightPath Virtual Primary Care,Specialty Group,Blair,2025-11-25,36,0.871,98,Behavioral Health,West
+PTR-002,Northstar Employer Health,Specialty Group,Casey,2025-02-21,48,0.876,179,Behavioral Health,Mountain
+PTR-003,Mosaic Women's Health,Retail Clinic,Devon,2024-05-13,24,0.839,123,Urgent Care,West
+PTR-004,Evergreen Behavioral Care,Employer,Emery,2025-07-12,24,0.815,104,Dermatology,Southeast
+PTR-005,Summit Weight Wellness,Specialty Group,Finley,2024-03-13,24,0.828,182,Dermatology,Midwest
+PTR-006,Blue Ridge Retail Clinic,Employer,Avery,2024-10-06,72,0.876,127,Behavioral Health,Southeast
+PTR-007,Kindred Pediatrics Online,Employer,Blair,2025-08-24,48,0.846,126,Primary Care,Southeast
+PTR-008,Cedar Specialty Network,Specialty Group,Casey,2024-03-16,48,0.862,206,Urgent Care,Midwest
+PTR-009,Prairie Direct Care,Specialty Group,Devon,2025-11-26,48,0.812,205,Primary Care,Mountain
+PTR-010,Harbor Urgent Telemed,Consumer Brand,Emery,2024-02-21,24,0.876,91,Weight Management,West
+PTR-011,Meridian Chronic Care,Employer,Finley,2024-11-21,24,0.792,91,Pediatrics,Midwest
+PTR-012,Atlas Pharmacy Care,Specialty Group,Avery,2024-04-06,36,0.764,119,Urgent Care,Midwest
+PTR-013,Aster Dermatology Online,Retail Clinic,Blair,2024-04-22,24,0.829,148,Dermatology,Southeast
+PTR-014,Verity Women's Wellness,Specialty Group,Casey,2024-10-08,72,0.757,171,Pediatrics,Midwest
+PTR-015,Copperfield Employer Clinic,Retail Clinic,Devon,2024-04-22,36,0.78,200,Primary Care,Southeast
+PTR-016,Oakline Behavioral Health,Employer,Emery,2025-01-16,24,0.745,206,Weight Management,Mountain
+PTR-017,Nova Specialty Partners,Specialty Group,Finley,2025-05-18,24,0.731,93,Dermatology,Northeast
+PTR-018,Luma Consumer Health,Specialty Group,Avery,2025-11-12,24,0.733,140,Weight Management,Midwest
